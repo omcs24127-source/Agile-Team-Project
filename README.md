@@ -3,7 +3,6 @@
 # College Management System
 
 > **Agile Software Development Practical**  
-> **Status:** Initial project setup completed
 
 A web-based application built using Agile practices to streamline student registration, daily attendance tracking, and examination record management for college administration.
 
